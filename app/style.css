@@ -1,0 +1,152 @@
+/* DealSleuth — warm paper, deep ink, one amber accent. No external fonts. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f7f2e9;
+  color: #1d2733;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.5;
+}
+a { color: #0b5cad; }
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  align-items: baseline;
+  padding: 14px 20px;
+  background: #1d2733;
+  color: #f7f2e9;
+}
+.brand {
+  font-size: 28px;
+  font-weight: bold;
+  color: #f7f2e9;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+.brand::before { content: "◆ "; color: #e8a317; }
+.tagline { font-size: 14px; color: #cfd8e3; font-family: system-ui, sans-serif; }
+main { max-width: 1080px; margin: 0 auto; padding: 8px 20px 32px; }
+.hero { padding: 18px 0 6px; }
+.eyebrow {
+  margin: 0 0 4px;
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #9a6200;
+}
+.hero h1 { margin: 0 0 8px; font-size: 38px; line-height: 1.1; }
+.lede { font-size: 18px; max-width: 720px; margin: 0 0 10px; }
+.stats { font-family: system-ui, sans-serif; font-size: 14px; color: #43536a; }
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 14px;
+  margin: 14px 0 8px;
+  background: #fffdf8;
+  border: 1px solid #d8cdb8;
+  border-radius: 10px;
+}
+.controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  color: #43536a;
+}
+.controls .search { flex: 1 1 220px; }
+.controls input, .controls select {
+  padding: 8px 10px;
+  font-size: 15px;
+  border: 1px solid #9aa8ba;
+  border-radius: 6px;
+  background: #fff;
+  color: #1d2733;
+}
+.count { font-family: system-ui, sans-serif; font-size: 14px; color: #43536a; margin: 4px 0 12px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+.card {
+  background: #fffdf8;
+  border: 1px solid #d8cdb8;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+}
+.card-top { display: flex; justify-content: space-between; gap: 8px; font-family: system-ui, sans-serif; font-size: 12px; }
+.category { font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; color: #9a6200; }
+.store { color: #43536a; }
+.card h3 { margin: 8px 0 6px; font-size: 19px; line-height: 1.25; }
+.card h3 a { color: #1d2733; text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.prices { margin: 0 0 4px; font-family: system-ui, sans-serif; }
+.price { font-size: 26px; font-weight: 800; color: #14532d; }
+.was { text-decoration: line-through; color: #6b7a8d; margin-left: 6px; }
+.off {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #c81e1e;
+  color: #fff;
+  font-weight: bold;
+  font-size: 14px;
+}
+.saving { margin: 0 0 8px; font-family: system-ui, sans-serif; font-size: 14px; }
+.verdict {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+  font-family: system-ui, sans-serif;
+}
+.verdict-new-low { background: #14532d; color: #fff; }
+.verdict-strong { background: #e8a317; color: #1d2733; }
+.verdict-good { background: #dbe7f3; color: #1d2733; }
+.verdict-routine { background: #e5e0d5; color: #43536a; }
+.checked { margin: auto 0 0; font-size: 13px; color: #43536a; font-family: system-ui, sans-serif; }
+.storelink { font-weight: bold; }
+.empty { padding: 24px; background: #fffdf8; border: 1px dashed #9aa8ba; border-radius: 10px; }
+.method { margin-top: 28px; padding-top: 8px; border-top: 2px solid #d8cdb8; }
+.method h2, .detail h2 { font-size: 22px; margin: 14px 0 6px; }
+.detail { background: #fffdf8; border: 1px solid #d8cdb8; border-radius: 10px; padding: 20px 22px; margin-top: 16px; }
+.detail h1 { font-size: 30px; line-height: 1.2; margin: 8px 0 10px; }
+.prices.big .price { font-size: 34px; }
+.cta {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 12px 20px;
+  background: #14532d;
+  color: #fff;
+  border-radius: 8px;
+  font-family: system-ui, sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+}
+.fineprint { font-size: 13px; color: #43536a; }
+.site-footer {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px 28px;
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  color: #43536a;
+}
+.loading { padding: 40px 0; font-size: 18px; }
+@media (max-width: 640px) {
+  .hero h1 { font-size: 30px; }
+  .detail h1 { font-size: 24px; }
+  .controls { flex-direction: column; }
+  .controls .search { flex: none; }
+  .controls label { width: 100%; }
+}
